@@ -43,3 +43,7 @@
 ## クレジット
 
 S0R4 STUDIO ([itch.io](https://s0r4141.itch.io/))
+
+## Blender モデル
+
+`Blender/models.blend` は元の Blender ファイルです(魔法陣・ドラゴン・スライム)。ゲームではこの中の魔法陣だけを FBX に書き出して `Assets/Resources/Models/MagicCircle.fbx` として使っています。
